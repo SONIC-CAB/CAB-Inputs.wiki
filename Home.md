@@ -1,4 +1,4 @@
-<img align="center"  src="https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/Plugfest-logo.png)">
+<img align="center"  src="https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/Plugfest-logo.png">
 <p align="center">
   <img width="460" height="300" src="http://www.fillmurray.com/460/300">
 </p>
