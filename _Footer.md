@@ -1,1 +1,1 @@
-All information is confidential to Plugfest orgaizers (Keysight and Aviz). 
+All information is confidential to Plugfest organizers (Keysight and Aviz). 
