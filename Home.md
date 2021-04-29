@@ -9,6 +9,7 @@ Keysight and Aviz Networks have partnered with the community to drive this plugf
 
 ## Customer Advisory Board
 The customer advisory board (CAB) is composed of hyperscalers, financial institutions, advanced enterprises, social platforms and others interested in better data center networking with open source solutions like SONiC. With the active help and participation of the CAB members, we were able to define test cases that capture aspects of networking performance important to potential SONiC users and customers. 
+![SONiC Plugfest CAB](https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/CAB-final.png)
 
 ## Benefits to participants
 
@@ -28,5 +29,6 @@ As an end-user of SONiC you will be able to:
 
 ## What are we testing?
 Over the last few months our teams have put together “Ixia open NOS verification suite for SONiC” which includes comprehensive test cases to validate SONiC readiness in 3 axes:
+![SONiC Plugfest test categories](https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/test-categpry.jpg)
 
 
