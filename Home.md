@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/Plugfest-logo.png">
 </p>
+
 # SONiC Plugfest 2021
 
 SONiC is big and getting bigger. With more than 4 Million ports already deployed and lot more to come in a growing list of cloud infrastructure providers and advanced enterprises, few data center trends are bigger, or more important than SONiC.
