@@ -3,7 +3,7 @@
 SONiC is big and getting bigger. With more than 4 Million ports already deployed and lot more to come in a growing list of cloud infrastructure providers and advanced enterprises, few data center trends are bigger, or more important than SONiC.
 ## Why PlugFest?
 This plugfest is an attempt to bring the community together and put SONiC under the lenses of both the end user of SONiC and the vendors in the ecosystem. Keysight and Aviz are the neutral members brining all the players in one level playing ground to see the present and future of SONiC.
-
+![SONiC Plugfest members](https://github.com/SONIC-CAB/CAB-Inputs/blob/main/img/plugfest-entities.svg)
 ## Neutral community members
 Keysight and Aviz Networks have partnered with the community to drive this plugfest as neutral third-party members. The neutral community members are responsible for defining the tests used in the plugfest to test vendor network gear.
 
